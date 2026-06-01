@@ -1,7 +1,7 @@
 lion
 chat mignon
 chien
-poule
+poule et coq
 tigre
 serpent
 cheval
