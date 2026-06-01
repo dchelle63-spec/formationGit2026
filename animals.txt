@@ -3,3 +3,5 @@ chat
 chien
 poule
 tigre
+serpent
+cheval
